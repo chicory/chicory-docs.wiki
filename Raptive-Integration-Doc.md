@@ -28,6 +28,8 @@ Publisher's must add the following line to their ads.txt file:
 chicoryapp.com, 1641021363254de6830750e1ca78e06d, DIRECT
 ```
 
+
+
 ## API Endpoint Details
 
 ---
