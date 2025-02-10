@@ -6,7 +6,6 @@
 - Real-time bid request and response handling
 - Support for banner ad formats
 - Publisher ID validation through ads.txt
-- Deal ID support through PMP objects
 - Secure HTTPS communication
 - Optional Support for targeting off Ad Refresh Rate (RTB 2.6)
   - Integration partners must provide a filled-out "Refresh" object for this
@@ -76,11 +75,6 @@ JSON (OpenRTB-compliant standard ad request)
       "w": 300,
       "h": 250,
       "pos": 1
-    },
-    "pmp": {
-      "deals": [
-        { "id": "CHI-DEAL-RAPTIVE" } <-- Chicory's PMP Deal ID to be added
-      ]
     },
     "tagid": "content_btf",
     "bidfloor": 0.41,
