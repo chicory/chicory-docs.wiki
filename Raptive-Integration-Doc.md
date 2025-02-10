@@ -13,11 +13,12 @@
 
 ## Request Flow
 
-```seq
-Publisher->Raptive: Send Bid Request
-Raptive->Chicory: Forward Request
-Chicory-->Raptive: Return Bid Response
-Raptive-->Publisher: Serve Ad Content
+```mermaid
+graph TD;
+  A[Publisher] -->|Send Bid Request| B[Raptive];
+  B -->|Forward Request| C[Chicory];
+  C -->|Return Bid Response| B;
+  B -->|Serve Ad Content| A;
 ```
 ## Partner Setup Requirements
 
