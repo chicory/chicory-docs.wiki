@@ -54,9 +54,9 @@ JSON (OpenRTB-compliant standard ad request)
 | imp[].banner | Object | Banner object specifying w/h details | Yes | Supported creative sizes are 300x250, 300x200, 300x90. See example below |
 | imp[].pmp.deals[] | Array | Array for custom PMP deals | Yes | PMP Deal "CHI-DEAL-RAPTIVE" should be filled out. |
 | imp[].tagid | String | Placement ID | Yes | Used for targeting placements |
-| site.publisher.id | String | Publisher identifier | No | Must be Chicory Seller ID: "1641021363254de6830750e1ca78e06d" |
+| site.publisher.id | String | Publisher identifier | No | Must be Chicory Seller ID: `1641021363254de6830750e1ca78e06d` |
 | site.domain | String | Domain of the page | Yes | e.g "thecookingblog.com" |
-| site.id | String | Site identifier | No | Raptive's Chicory-Assigned ID "a6c7c5e00c8f4d2fa91c731c29989683" |
+| site.id | String | Site identifier | No | Raptive's Chicory-Assigned ID `a6c7c5e00c8f4d2fa91c731c29989683` |
 
 ### Example Request 
 
