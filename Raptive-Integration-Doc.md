@@ -8,8 +8,8 @@
 - Publisher ID validation through ads.txt
 - Deal ID support through PMP objects
 - Secure HTTPS communication
-- Support for targeting off Ad Refresh Rate (RTB 2.6)
-  - Integration partners must provide a filled-out "Refresh" object
+- Optional Support for targeting off Ad Refresh Rate (RTB 2.6)
+  - Integration partners must provide a filled-out "Refresh" object for this
 
 ## Request Flow
 
