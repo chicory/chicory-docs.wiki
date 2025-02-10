@@ -82,7 +82,7 @@ JSON (OpenRTB-compliant standard ad request)
         { "id": "CHI-DEAL-RAPTIVE" }
       ]
     },
-    "tagid": "recipe_mobile",
+    "tagid": "content_btf",
     "bidfloor": 0.41,
     "bidfloorcur": "USD",
     "secure": 1,
@@ -92,10 +92,10 @@ JSON (OpenRTB-compliant standard ad request)
     }
   }],
   "site": {
-    "id": "a6c7c5e00c8f4d2fa91c731c29989683",
+    "id": "a6c7c5e00c8f4d2fa91c731c29989683", <-- Chicory Assigned ID for Raptive
     "domain": "thecookingblog.com",
     "publisher": {
-      "id": "1641021363254de6830750e1ca78e06d"
+      "id": "1641021363254de6830750e1ca78e06d" <--- Chicory seller ID
     }
   }
 }
