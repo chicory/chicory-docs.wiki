@@ -80,7 +80,7 @@ JSON (OpenRTB-compliant standard ad request)
     },
     "pmp": {
       "deals": [
-        { "id": "CHI-DEAL-RAPTIVE" }
+        { "id": "CHI-DEAL-RAPTIVE" } <-- Chicory's PMP Deal ID to be added
       ]
     },
     "tagid": "content_btf",
