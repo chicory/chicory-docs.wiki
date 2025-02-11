@@ -22,7 +22,7 @@ graph TD;
 ## Partner Setup Requirements
 
 ### ads.txt Configuration
-Publisher's must add the following line to their ads.txt file:
+Publishers must add the following line to their ads.txt file:
 
 ```
 chicoryapp.com, 1641021363254de6830750e1ca78e06d, DIRECT
